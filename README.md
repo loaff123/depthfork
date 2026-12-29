@@ -1,5 +1,7 @@
 # DepthFork
 
+[Explore the Chisholm Lake core · 交互查看岩芯年代](https://loaff123.github.io/depthfork/)
+
 At 37.5 cm in Chisholm Lake core CHIS19, two published age windows miss each other by 251 years. Which combinations of dates can a single age–depth curve satisfy? At an unmeasured layer, can there be a gap between two plausible age ranges?
 
 DepthFork finds the largest number of windows that can hold together. It keeps every possible age at each requested depth among the best-fitting histories. Select an endpoint to see a full history attaining it. You can change the sedimentation time limits and permit one hiatus anywhere in the core.
