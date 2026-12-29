@@ -1,0 +1,8 @@
+# Acceptance gates
+
+Maximise the number of closed age windows hit by a continuous-depth chronology with sedimentation time between minRate and maxRate in years per cm, allowing at most one age jump between sampled horizons, size 0 through hiatus years. Age does not decrease with depth. Probe any in-range quarter-centimetre depth, including a depth coinciding with a date. Return exact unions of closed age intervals at all knots, classify each record by whether all, some or no optimal histories hit it, and supply complete histories attaining both endpoints of every probe interval. No year grid or convexification.
+
+* Test the seven published CHIS19 dates, including conflicting replicates. Compare with a shallow-first greedy baseline which keeps a record if the retained subset remains feasible under the same rate and hiatus limits. Preserve ties and a greedy failure. Compare with and without jump permission.
+* Independent enumeration of subsets and jump positions on at least 250 seeded small inputs. Require exact scores, classifications and all projected intervals, plus valid endpoint histories. Challenge singleton contacts, disconnected support, collapsed slopes, corrupted reports and invalid inputs.
+* Stress at least 100 records with variable rates and nonzero jump, all knot projections, under 5 seconds and 256 MiB process RSS on an ordinary CPU. Report boundaries and actual measurements. No broad speed claim.
+* English and Chinese static subpath. Check 1280, 390 and 320 px, keyboard, touch emulation, refresh, import, error recovery, verified downloads, no console or request errors and zero axe violations. Review rights and assumptions. Rebuild and repeat from a clean archive.
